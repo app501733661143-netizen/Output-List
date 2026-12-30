@@ -10,36 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-31 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/11/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/50/image",
-        "team1Title": "Coventry",
-        "team2Title": "Brentford",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd|drmScheme=clearkey&drmLicense=75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63693/load-playlist-multi,)SD SERVER,,http://193.47.62.59/hls/GGGGAA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-31 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/60/image",
-        "team1Title": "Crystal Palace",
-        "team2Title": "Bournemouth",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=6af7dc06a03cb7b57e5a6ad97a2b88e0:0a86b46d6b8a5cfbdec57f22bbd741b2,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63696/load-playlist-multi,)SKY GOLF 2,,https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8,)SD SERVER,,http://193.47.62.55/hls/GGGGAAA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-31 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2349/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2352/image",
-        "team1Title": "Dundee Utd",
-        "team2Title": "Celtic",
-        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,)beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,)SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,)SD SERVER,,http://193.47.62.55/hls/GGGGA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "FOOTBALL | Liga Portugal Betclic",
         "matchTime": "2026-12-31 02:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4500/image",
@@ -51,52 +21,12 @@
     },
     {
         "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-31 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/43/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
-        "team1Title": "Fulham",
-        "team2Title": "Arsenal",
-        "streamLink": "PEACOCK FHD,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd|drmScheme=clearkey&drmLicense=aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f,)FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd|drmScheme=clearkey&drmLicense=6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461,)DAZN ES FHD,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd|drmScheme=clearkey&drmLicense=ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3,)SKY SPORTS HD,,https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi,)FOX SPORTS PL,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297,)beIN SPORTS 1 AR,,https://cp11.adabmedia.com/hls2/bein1.m3u8,)SD SERVER,,http://193.47.62.44/hls/GGGGAAAA.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
         "matchTime": "2026-12-31 02:15:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/32/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/38/image",
         "team1Title": "Ipswich",
         "team2Title": "Chelsea",
         "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd|drmScheme=clearkey&drmLicense=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63702/load-playlist-multi,)HD SERVER,,https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8,)SKY SPORTS FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,)SD SERVER,,http://193.47.62.59/hls/UUUUDDD.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-31 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/35/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
-        "team1Title": "Man Utd",
-        "team2Title": "Sunderland",
-        "streamLink": "PEACOCK FHD,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/unuaqaefzh/out/v1/90e3b888c4cc466caefa93fef4dc56ce/cenc.mpd|drmScheme=clearkey&drmLicense=d68c7f2104bcf112d5c66d5d30bf8099:668c8b5be955906dc8a581d409d822b8,)FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,)DAZN ES FHD,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/06szdq8yhc/out/v1/3240baa2038f421eaa80209f6f2fcb48/cenc.mpd|drmScheme=clearkey&drmLicense=e84f2600ac46dea2f441189f6fc42ffb:1f7a5f063f5b811e0f740e4103ede6ba,)SKY MAIN EVENT HD,,https://chatgpt.hereisman.net/playlist/63698/load-playlist-multi,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63697/load-playlist-multi,)SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Premier League",
-        "matchTime": "2026-12-31 01:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
-        "team1Title": "Newcastle",
-        "team2Title": "Forest",
-        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd|drmScheme=clearkey&drmLicense=4e7e43bf9b8d08b84f9f4bd0e5fb1441:d0a649a7c6289044e747d0c93a22d774,)SKY SPORTS PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd|drmScheme=clearkey&drmLicense=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63695/load-playlist-multi,)ARENA 4 PREMIUM FHD,,https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd|drmScheme=clearkey&drmLicense=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d,)SD SERVER,,http://193.47.62.44/hls/UUUUD.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | Scottish Premiership",
-        "matchTime": "2026-12-31 01:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/2351/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2357/image",
-        "team1Title": "Rangers",
-        "team2Title": "Dundee",
-        "streamLink": "HD SERVER,,https://play.lacrima2000.com/live/a45559c72e61e031.m3u8,)SD SERVER,,http://193.47.62.59/hls/GGGG.m3u8",
         "isHot": true
     },
     {
@@ -360,6 +290,36 @@
         "isHot": false
     },
     {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-31 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/11/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/50/image",
+        "team1Title": "Coventry",
+        "team2Title": "Brentford",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd|drmScheme=clearkey&drmLicense=75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63693/load-playlist-multi,)SD SERVER,,http://193.47.62.59/hls/GGGGAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-31 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/60/image",
+        "team1Title": "Crystal Palace",
+        "team2Title": "Bournemouth",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tsfm6c7mia/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd|drmScheme=clearkey&drmLicense=6af7dc06a03cb7b57e5a6ad97a2b88e0:0a86b46d6b8a5cfbdec57f22bbd741b2,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63696/load-playlist-multi,)SKY GOLF 2,,https://bl.rutube.ru/livestream/a7a17d6b994f02a80aebd69435266b58/index.m3u8,)SD SERVER,,http://193.47.62.55/hls/GGGGAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-31 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2349/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2352/image",
+        "team1Title": "Dundee Utd",
+        "team2Title": "Celtic",
+        "streamLink": "PREMIER SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f,)beIN ENGLISH FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,)SportDigital FussBall,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd|drmScheme=clearkey&drmLicense=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8,)SD SERVER,,http://193.47.62.55/hls/GGGGA.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "FOOTBALL | EPL GOAL RUSH",
         "matchTime": "2026-12-05 20:55:00",
         "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
@@ -367,6 +327,46 @@
         "team1Title": "EPL GOAL RUSH",
         "team2Title": "EPL GOAL RUSH",
         "streamLink": "PEACOCK FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8,)SKY SPORT DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,)PEACOCK ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd|drmScheme=clearkey&drmLicense=5686b04563fab4da9aca869a375ec72b:51db289bd0ae17d8fa9ca84eaceae3a8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-31 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/43/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/42/image",
+        "team1Title": "Fulham",
+        "team2Title": "Arsenal",
+        "streamLink": "PEACOCK FHD,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd|drmScheme=clearkey&drmLicense=aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f,)FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd|drmScheme=clearkey&drmLicense=6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461,)DAZN ES FHD,,https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd|drmScheme=clearkey&drmLicense=ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3,)SKY SPORTS HD,,https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi,)FOX SPORTS PL,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd|drmScheme=clearkey&drmLicense=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297,)beIN SPORTS 1 AR,,https://cp11.adabmedia.com/hls2/bein1.m3u8,)SD SERVER,,http://193.47.62.44/hls/GGGGAAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-31 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/35/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/41/image",
+        "team1Title": "Man Utd",
+        "team2Title": "Sunderland",
+        "streamLink": "PEACOCK FHD,,https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/unuaqaefzh/out/v1/90e3b888c4cc466caefa93fef4dc56ce/cenc.mpd|drmScheme=clearkey&drmLicense=d68c7f2104bcf112d5c66d5d30bf8099:668c8b5be955906dc8a581d409d822b8,)FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|drmScheme=clearkey&drmLicense=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298,)DAZN ES FHD,,https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/06szdq8yhc/out/v1/3240baa2038f421eaa80209f6f2fcb48/cenc.mpd|drmScheme=clearkey&drmLicense=e84f2600ac46dea2f441189f6fc42ffb:1f7a5f063f5b811e0f740e4103ede6ba,)SKY MAIN EVENT HD,,https://chatgpt.hereisman.net/playlist/63698/load-playlist-multi,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63697/load-playlist-multi,)SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Premier League",
+        "matchTime": "2026-12-31 01:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/39/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/14/image",
+        "team1Title": "Newcastle",
+        "team2Title": "Forest",
+        "streamLink": "FUBO SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd|drmScheme=clearkey&drmLicense=4e7e43bf9b8d08b84f9f4bd0e5fb1441:d0a649a7c6289044e747d0c93a22d774,)SKY SPORTS PL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd|drmScheme=clearkey&drmLicense=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757,)PEACOCK HD,,https://chatgpt.hereisman.net/playlist/63695/load-playlist-multi,)ARENA 4 PREMIUM FHD,,https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd|drmScheme=clearkey&drmLicense=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d,)SD SERVER,,http://193.47.62.44/hls/UUUUD.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Scottish Premiership",
+        "matchTime": "2026-12-31 01:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/2351/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2357/image",
+        "team1Title": "Rangers",
+        "team2Title": "Dundee",
+        "streamLink": "HD SERVER,,https://play.lacrima2000.com/live/a45559c72e61e031.m3u8,)SD SERVER,,http://193.47.62.59/hls/GGGG.m3u8",
         "isHot": false
     },
     {
