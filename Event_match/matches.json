@@ -6,7 +6,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/56021/image",
         "team1Title": "Al-Ittihad",
         "team2Title": "Al-Taawoun",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "FOX DEPORTES FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd|drmScheme=clearkey&drmLicense=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811,)FOX SOCCER+ HD,,https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd|drmScheme=clearkey&drmLicense=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
         "isHot": true
     },
     {
@@ -30,13 +30,23 @@
         "isHot": true
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 00:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
+        "team1Title": "Hornets",
+        "team2Title": "Spurs",
+        "streamLink": "Link 1,,https://no.link",
+        "isHot": true
+    },
+    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2026-12-31 23:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4282/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/47359/image",
         "team1Title": "Nebraska",
         "team2Title": "Florida",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7,)CFB HD,,https://chatgpt.hereisman.net/playlist/63750/load-playlist.m3u8,)CFB 2,,https://chatgpt.hereisman.net/playlist/63751/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -431,16 +441,6 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 00:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3430/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team1Title": "Hornets",
-        "team2Title": "Spurs",
-        "streamLink": "Link 1,,https://no.link",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2027-01-01 05:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
@@ -476,7 +476,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4290/image",
         "team1Title": "Ole Miss",
         "team2Title": "USC",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
         "isHot": false
     },
     {
