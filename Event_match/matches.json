@@ -1,12 +1,12 @@
 [
     {
-        "eventTitle": "BOXING | AEW Dynamite",
-        "matchTime": "2026-12-31 06:00:00",
-        "team1Logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
-        "team2Logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
-        "team1Title": "AEW",
-        "team2Title": "AEW",
-        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,)FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426",
+        "eventTitle": "CRICKET | D3 T20 Trophy",
+        "matchTime": "2026-12-31 12:30:00",
+        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "team1Title": "D3 T20",
+        "team2Title": "D3 T20",
+        "streamLink": "T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8,)T SPORTS SD,,http://80.97.161.64/r/d3/master.m3u8",
         "isHot": true
     },
     {
@@ -17,36 +17,6 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,)SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,)SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-31 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3434/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
-        "team1Title": "Jazz",
-        "team2Title": "Knicks",
-        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/e371cc86-d91a-4979-9185-334d02510395/master.m3u8,)NBA HD,,https://chatgpt.hereisman.net/playlist/63712/load-playlist,)SD SERVER,,http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-31 08:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3416/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
-        "team1Title": "Suns",
-        "team2Title": "76ers",
-        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/86ce9bd1-0714-4464-9f61-35017bb88203/master.m3u8,)NBA HD,,https://chatgpt.hereisman.net/playlist/63719/load-playlist,)NBA S-2,,https://chatgpt.hereisman.net/playlist/63718/load-playlist,)5Sport LIVE,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8,)SD SERVER,,http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2026-12-31 09:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3428/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3412/image",
-        "team1Title": "Warriors",
-        "team2Title": "Rockets",
-        "streamLink": "NBA FHD,,https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8,)NBA HD,,https://chatgpt.hereisman.net/playlist/63741/load-playlist.m3u8,)NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)NBA FHD 2,,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,)5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8,)5Sport 4K,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8,)SD SERVER,,http://193.47.62.59/hls/QAQAQAA.m3u8",
         "isHot": true
     },
     {
@@ -67,16 +37,6 @@
         "team1Title": "AUS",
         "team2Title": "NZ",
         "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,)FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,)PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,)TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,)TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,)SD SERVER,,http://193.47.62.44/hls/55666.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "CRICKET | D3 T20 Trophy",
-        "matchTime": "2026-12-31 12:30:00",
-        "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "team2Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
-        "team1Title": "D3 T20",
-        "team2Title": "D3 T20",
-        "streamLink": "T SPORTS HD,,http://103.209.196.22:84/feed1001/index.m3u8,)T SPORTS SD,,http://80.97.161.64/r/d3/master.m3u8",
         "isHot": false
     },
     {
@@ -447,6 +407,16 @@
         "team1Title": "Wycombe",
         "team2Title": "Leicester",
         "streamLink": "Link 1,,https://no.link",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | AEW Dynamite",
+        "matchTime": "2027-01-07 06:00:00",
+        "team1Logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+        "team2Logo": "https://i.ibb.co/sdQb8WBx/20260310-203106.png",
+        "team1Title": "AEW",
+        "team2Title": "AEW",
+        "streamLink": "TSN SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,)FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426",
         "isHot": false
     },
     {
