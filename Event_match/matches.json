@@ -10,16 +10,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "FOOTBALL | Saudi Pro League",
-        "matchTime": "2026-12-31 21:10:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/269199/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/168086/image",
-        "team1Title": "Al-Kholood",
-        "team2Title": "Al-Hazem",
-        "streamLink": "HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -36,7 +26,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
         "team1Title": "Hornets",
         "team2Title": "Spurs",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)NBA FHD 2,,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,)5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8,)HD SERVER,,https://chatgpt.hereisman.net/playlist/63753/load-playlist.m3u8",
         "isHot": true
     },
     {
@@ -406,7 +396,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4413/image",
         "team1Title": "Bengals",
         "team2Title": "Ravens",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "TSN 1 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|drmScheme=clearkey&drmLicense=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d,)TSN 4 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,)TSN 5 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,)SKY TOP EVENT DE,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,)5Sport LIVE,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
         "isHot": false
     },
     {
@@ -526,7 +516,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3421/image",
         "team1Title": "Suns",
         "team2Title": "Knicks",
-        "streamLink": "Link 1,,https://no.link",
+        "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)NBA FHD 2,,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8,)5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
         "isHot": false
     },
     {
@@ -546,16 +536,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3417/image",
         "team1Title": "Timberwolves",
         "team2Title": "Nuggets",
-        "streamLink": "Link 1,,https://no.link",
-        "isHot": false
-    },
-    {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2027-01-01 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4313/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4305/image",
-        "team1Title": "UCLA",
-        "team2Title": "SMU",
         "streamLink": "Link 1,,https://no.link",
         "isHot": false
     },
@@ -617,6 +597,16 @@
         "team1Title": "Al-Ettifaq",
         "team2Title": "Al-Fayha",
         "streamLink": "SD SERVER,,http://193.47.62.41/hls/F777AAAQAQQQ.m3u8,)HD SERVER,,https://pull.niues.live/live/stream-327159_lsd.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | Saudi Pro League",
+        "matchTime": "2026-12-31 21:10:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/269199/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/168086/image",
+        "team1Title": "Al-Kholood",
+        "team2Title": "Al-Hazem",
+        "streamLink": "HD SERVER,,https://live1080.nyxelledgepipeline.com/live/channel2.m3u8",
         "isHot": false
     },
     {
