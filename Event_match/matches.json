@@ -1,15 +1,5 @@
 [
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3432/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
-        "team1Title": "Cavaliers",
-        "team2Title": "Clippers",
-        "streamLink": "HD SERVER,,https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8,)LOW QUALITY,,http://193.47.62.59/hls/SBBBA.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHERS | GOLF EVENTOS",
         "matchTime": "2026-11-06 11:30:00",
         "team1Logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
@@ -17,16 +7,6 @@
         "team1Title": "GOLF EVENTOS",
         "team2Title": "GOLF EVENTOS",
         "streamLink": "SKY GOLF FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,)SKY GOLF ALT,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd|drmScheme=clearkey&drmLicense=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a,)SD SERVER,,http://193.47.62.59/hls/UUUU.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3423/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team1Title": "Hawks",
-        "team2Title": "Bucks",
-        "streamLink": "HD SERVER,,https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8,)NBA LIVE,,https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8,)HD QUALITY,,https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8,)LOW QUALITY,,http://193.47.62.50/hls/SBBB.m3u8",
         "isHot": true
     },
     {
@@ -47,16 +27,6 @@
         "team1Title": "Ole Miss",
         "team2Title": "USC",
         "streamLink": "ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 02:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
-        "team1Title": "Pacers",
-        "team2Title": "Magic",
-        "streamLink": "HD SERVER,,https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8,)HD QUALITY,,https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8,)LOW QUALITY,,http://193.47.62.44/hls/SBBBAA.m3u8",
         "isHot": true
     },
     {
@@ -640,6 +610,16 @@
         "isHot": false
     },
     {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3432/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
+        "team1Title": "Cavaliers",
+        "team2Title": "Clippers",
+        "streamLink": "HD SERVER,,https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8,)LOW QUALITY,,http://193.47.62.59/hls/SBBBA.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "OTHER | DARTS PDC",
         "matchTime": "2026-11-22 01:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
@@ -647,6 +627,16 @@
         "team1Title": "DARTS PDC",
         "team2Title": "DARTS PDC",
         "streamLink": "SPORT 1 DE FHD,,https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|drmScheme=clearkey&drmLicense=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0,)NOVA2 SPORTS FHD,,https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|drmScheme=clearkey&drmLicense=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d,)SD SERVER,,http://193.47.62.59/hls/BEEEAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3423/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team1Title": "Hawks",
+        "team2Title": "Bucks",
+        "streamLink": "HD SERVER,,https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8,)NBA LIVE,,https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8,)HD QUALITY,,https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8,)LOW QUALITY,,http://193.47.62.50/hls/SBBB.m3u8",
         "isHot": false
     },
     {
@@ -677,6 +667,16 @@
         "team1Title": "NFL",
         "team2Title": "NFL",
         "streamLink": "REDZONE - WEEK 16,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4u5njvkqen/out/v1/63e56048730d432aa4a9fd2aece4aea9/cenc.mpd|drmScheme=clearkey&drmLicense=27d466f9f003e4740e0562796387eb9d:9ccedf23fdd60ed3de38649cf09e25a9,)REDZONE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|drmScheme=clearkey&drmLicense=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b,)SKY MIX FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|drmScheme=clearkey&drmLicense=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0,)NFL REDZONE HD,,https://chatgpt.hereisman.net/playlist/63469/load-playlist,)NFL REDZONE S2,,https://chatgpt.hereisman.net/playlist/63468/load-playlist,)NFL REDZONE S3,,https://chatgpt.hereisman.net/playlist/63470/load-playlist,)NFL REDZONE S4,,https://chatgpt.hereisman.net/playlist/63490/load-playlist,)SD SERVER,,http://193.47.62.59/hls/LILILIAAA.m3u8,)REDZONE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd|drmScheme=clearkey&drmLicense=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 02:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
+        "team1Title": "Pacers",
+        "team2Title": "Magic",
+        "streamLink": "HD SERVER,,https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8,)HD QUALITY,,https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8,)LOW QUALITY,,http://193.47.62.44/hls/SBBBAA.m3u8",
         "isHot": false
     },
     {
