@@ -50,12 +50,32 @@
         "isHot": true
     },
     {
+        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
+        "matchTime": "2027-01-01 02:45:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/4385/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/4290/image",
+        "team1Title": "Ole Miss",
+        "team2Title": "USC",
+        "streamLink": "ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+        "isHot": true
+    },
+    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2027-01-01 02:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3419/image",
         "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
         "team1Title": "Pacers",
         "team2Title": "Magic",
+        "streamLink": "Link 1,,https://no.link",
+        "isHot": true
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-01 03:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3426/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3417/image",
+        "team1Title": "Timberwolves",
+        "team2Title": "Nuggets",
         "streamLink": "Link 1,,https://no.link",
         "isHot": true
     },
@@ -460,16 +480,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
-        "matchTime": "2027-01-01 02:45:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/4385/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/4290/image",
-        "team1Title": "Ole Miss",
-        "team2Title": "USC",
-        "streamLink": "ESPN DEPORTES FHD,,https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|drmScheme=clearkey&drmLicense=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-        "isHot": false
-    },
-    {
         "eventTitle": "BOXING | One Friday Fights",
         "matchTime": "2027-01-01 18:00:00",
         "team1Logo": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
@@ -516,16 +526,6 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
         "team1Title": "Thunder",
         "team2Title": "Heat",
-        "streamLink": "Link 1,,https://no.link",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-01 03:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3426/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3417/image",
-        "team1Title": "Timberwolves",
-        "team2Title": "Nuggets",
         "streamLink": "Link 1,,https://no.link",
         "isHot": false
     },
