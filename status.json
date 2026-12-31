@@ -1,11 +1,11 @@
 {
- "last_run_utc": "2026-12-31 12:50",
+ "last_run_utc": "2026-12-31 13:56",
  "jobs": [
   "Event_match: matches.json 70->70",
-  "CricGo: matches.json 3->3",
-  "cricgo-M3u: cricgo.m3u 18->18",
-  "Movie-Playlist-To-json: movies.json 22135->22135",
-  "MLSBD: movies.json 966->966",
+  "CricGo: not due (every 120 min)",
+  "cricgo-M3u: not due (every 120 min)",
+  "Movie-Playlist-To-json: not due (every 120 min)",
+  "MLSBD: not due (every 120 min)",
   "IBCCL-FTB: not due (every 360 min)"
  ]
 }
