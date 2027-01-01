@@ -1,7 +1,7 @@
 {
- "last_run_utc": "2027-01-01 10:44",
+ "last_run_utc": "2027-01-01 11:39",
  "jobs": [
-  "Event_match: matches.json 99->97",
+  "Event_match: not due (every 60 min)",
   "CricGo: not due (every 120 min)",
   "cricgo-M3u: not due (every 120 min)",
   "Movie-Playlist-To-json: not due (every 120 min)",
