@@ -16,17 +16,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/187759/image",
         "team1Title": "HEA",
         "team2Title": "HUR",
-        "streamLink": "Link 1,,https://no.link",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2027-01-01 14:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/72926/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/371682/image",
-        "team1Title": "Western Sydney",
-        "team2Title": "Macarthur",
-        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "streamLink": "WILLOW FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd|drmScheme=clearkey&drmLicense=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc,)FOX CRICKET FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e,)FANCODE2 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47,)WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd|drmScheme=clearkey&drmLicense=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc,)SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,)TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,)TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8,)PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,)EUROSPORT HD,,https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8,)SD SERVER,,http://193.47.62.50/hls/SSSSAA.m3u8",
         "isHot": true
     },
     {
@@ -900,26 +890,6 @@
         "isHot": false
     },
     {
-        "eventTitle": "CRICKET | Big Bash League",
-        "matchTime": "2027-01-01 11:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/187761/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/187764/image",
-        "team1Title": "REN",
-        "team2Title": "SIX",
-        "streamLink": "WILLOW FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831,)FOX CRICKET FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd|drmScheme=clearkey&drmLicense=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e,)FANCODE FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|drmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6,)WILLOW ALT,,https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd|drmScheme=clearkey&drmLicense=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831,)SKY CRICKET FHD,,https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8,)TEN SPORTS HD,,https://live.msnetworks.net/ten-sports/master.m3u8,)TAPMAD FHD,,https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8,)PTV SPORTS HD,,https://live.msnetworks.net/ptv-sports/master.m3u8,)EUROSPORT HD,,https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8,)SD SERVER,,http://193.47.62.50/hls/SSSSAA.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2027-01-01 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/800224/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2946/image",
-        "team1Title": "Auckland",
-        "team2Title": "Adelaide United",
-        "streamLink": "TNT SPORTS 1,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,)FANCODE 2 FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-        "isHot": false
-    },
-    {
         "eventTitle": "FOOTBALL | Bundesliga Conference",
         "matchTime": "2026-12-19 20:25:00",
         "team1Logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
@@ -947,6 +917,16 @@
         "team1Title": "The Golazo Show",
         "team2Title": "The Golazo Show",
         "streamLink": "PARAMOUNT+ FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,)PARAMOUNT+ ALT,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpgujqhbq4/out/v1/f5983012f164444f92d18e9212e8825a/cenc.mpd|drmScheme=clearkey&drmLicense=ac260e7cfed18efa45d25eb32c90e676:369390322300b55587700c68e63d0886,)DAZN DE FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/unlu8d3ok9/out/v1/3f60b904091e4c5eab103e43b62685b2/cenc.mpd|drmScheme=clearkey&drmLicense=0a02f4f4a960009e5cdb062f53e4ab1a:4a31a30770398ef6a1ce171941228f25,)SD SERVER,,http://193.47.62.41/hls/KFFFAAAA.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2027-01-01 14:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/72926/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/371682/image",
+        "team1Title": "Western Sydney",
+        "team2Title": "Macarthur",
+        "streamLink": "TNT SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "isHot": false
     },
     {
