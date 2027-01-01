@@ -20,16 +20,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2027-01-02 01:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3705/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3687/image",
-        "team1Title": "Nashville Predators",
-        "team2Title": "Florida Panthers",
-        "streamLink": "SPORTSCAST,,https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "RUGBY | Prem Rugby",
         "matchTime": "2027-01-02 01:45:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4202/image",
@@ -117,7 +107,7 @@
         "team1Title": "Pittsburgh Penguins",
         "team2Title": "Minnesota Wild",
         "streamLink": "",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BOXING | WWE Friday Night SmackDown",
@@ -347,6 +337,16 @@
         "team1Title": "Burnley",
         "team2Title": "Sheffield United",
         "streamLink": "PARAMOUNT+ FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1/80e3d72d6f5c4c72bcb4b494500ac2cb/cenc.mpd|drmScheme=clearkey&drmLicense=8676cffdf0752fe572c5adb320ee476e:547c5d4d16df8225c1a7d09930ab3e20,)BEIN3 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|drmScheme=clearkey&drmLicense=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e,)CBS SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|drmScheme=clearkey&drmLicense=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861,)SKY TOP EVENT FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|drmScheme=clearkey&drmLicense=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901,)SKY SPORTS EPL FHD,,https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|drmScheme=clearkey&drmLicense=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f,)LOW QUALITY USE VPN,,http://193.47.62.59/hls/IBBBAAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "HOCKEY | NHL",
+        "matchTime": "2027-01-02 01:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3705/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3687/image",
+        "team1Title": "Nashville Predators",
+        "team2Title": "Florida Panthers",
+        "streamLink": "SPORTSCAST,,https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
         "isHot": false
     }
 ]
