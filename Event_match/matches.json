@@ -1,25 +1,5 @@
 [
     {
-        "eventTitle": "BOXING | AEW DYNAMIC",
-        "matchTime": "2027-01-02 02:45:00",
-        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-        "team1Title": "AEW DYNAMIC",
-        "team2Title": "AEW DYNAMIC",
-        "streamLink": "TSN SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,)FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,)HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,)LOW QUALITY USE VPN,,http://193.47.62.41/hls/GOOO.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BOXING | WWE Friday Night SmackDown",
-        "matchTime": "2027-01-02 06:00:00",
-        "team1Logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-        "team2Logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-        "team1Title": "WWE Friday Night SmackDown",
-        "team2Title": "WWE Friday Night SmackDown",
-        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,)USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)5Sport PLUS,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8,)WWE LIVE FHD 2,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,)WWE LIVE FHD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net/,)WWE LIVE FHD 3,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,)WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,)USA TV US VPN,,https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41,)HD QUALITY SMACK,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
-        "isHot": true
-    },
-    {
         "eventTitle": "OTHER | TENNIS | EVENTO",
         "matchTime": "2027-01-02 06:05:00",
         "team1Logo": "https://i.ibb.co/jPv7P49q/Sktenn.png",
@@ -27,26 +7,6 @@
         "team1Title": "TENNIS | EVENTO",
         "team2Title": "TENNIS | EVENTO",
         "streamLink": "SKY SPORTS TENNIS - FHD,,https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=8W3-qi6L4hzOhynVnQ1rXw&e=2075285627&scheme=https,)TENNIS FHD,,https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd|drmScheme=clearkey&drmLicense=59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a,)Tennis United Cup,,http://193.47.62.50/hls/BUUUAAAAFF.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-02 08:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3434/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
-        "team1Title": "Utah Jazz",
-        "team2Title": "Boston Celtics",
-        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63863/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/63864/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.55/hls/NOOOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "FOOTBALL | A-League Men",
-        "matchTime": "2027-01-02 10:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/2934/image",
-        "team1Title": "Wellington Phoenix",
-        "team2Title": "Newcastle Jets",
-        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,)LOW QUALITY USE VPN,,http://193.47.62.55/hls/bbbb.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": true
     },
     {
@@ -77,7 +37,7 @@
         "team1Title": "D3 T20",
         "team2Title": "D3 T20",
         "streamLink": "T SPORTS TV,,http://103.209.196.22:84/feed1001/index.m3u8,)T SPORTS HD,,https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "BASKETBALL | NBL",
@@ -87,7 +47,7 @@
         "team1Title": "Illawarra Hawks",
         "team2Title": "Cairns Taipans",
         "streamLink": "5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "FOOTBALL | A-League Women",
@@ -97,7 +57,7 @@
         "team1Title": "Western Sydney Wanderers",
         "team2Title": "Adelaide United",
         "streamLink": "TNT3UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|drmScheme=clearkey&drmLicense=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-        "isHot": false
+        "isHot": true
     },
     {
         "eventTitle": "CRICKET | Big Bash League",
@@ -1200,6 +1160,26 @@
         "isHot": false
     },
     {
+        "eventTitle": "BOXING | AEW DYNAMIC",
+        "matchTime": "2027-01-02 02:45:00",
+        "team1Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team2Logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+        "team1Title": "AEW DYNAMIC",
+        "team2Title": "AEW DYNAMIC",
+        "streamLink": "TSN SPORTS FHD.,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|drmScheme=clearkey&drmLicense=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0,)FOX SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|drmScheme=clearkey&drmLicense=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426,)HD QUALITY,,https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net/new-stream-embed/54227?ad=111,)LOW QUALITY USE VPN,,http://193.47.62.41/hls/GOOO.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BOXING | WWE Friday Night SmackDown",
+        "matchTime": "2027-01-02 06:00:00",
+        "team1Logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+        "team2Logo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+        "team1Title": "WWE Friday Night SmackDown",
+        "team2Title": "WWE Friday Night SmackDown",
+        "streamLink": "USA TV FHD,,https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd|drmScheme=clearkey&drmLicense=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f,)USA NETWORK HD,,https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)5Sport PLUS,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8,)WWE LIVE FHD 2,,https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8,)WWE LIVE FHD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net/,)WWE LIVE FHD 3,,https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8,)WWE SMACK+ HD,,https://chatgpt.hereisman.net/playlist/58881/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net,)USA TV US VPN,,https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd|drmScheme=clearkey&drmLicense=58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41,)HD QUALITY SMACK,,https://admin2.formaturamaxi.com.br/wwe.m3u8",
+        "isHot": false
+    },
+    {
         "eventTitle": "BASKETBALL | NBA",
         "matchTime": "2027-01-02 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
@@ -1227,6 +1207,26 @@
         "team1Title": "Houston Rockets",
         "team2Title": "Dallas Mavericks",
         "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63862/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)NBA FHD 2,,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https,)SPORTSCAST.,,https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.44/hls/NOOOAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,)5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+        "isHot": false
+    },
+    {
+        "eventTitle": "BASKETBALL | NBA",
+        "matchTime": "2027-01-02 08:30:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3434/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3422/image",
+        "team1Title": "Utah Jazz",
+        "team2Title": "Boston Celtics",
+        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63863/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/63864/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.55/hls/NOOOAAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
+        "isHot": false
+    },
+    {
+        "eventTitle": "FOOTBALL | A-League Men",
+        "matchTime": "2027-01-02 10:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/7568/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/2934/image",
+        "team1Title": "Wellington Phoenix",
+        "team2Title": "Newcastle Jets",
+        "streamLink": "TNT1UK SPORTS FHD,,https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|drmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749,)LOW QUALITY USE VPN,,http://193.47.62.55/hls/bbbb.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
