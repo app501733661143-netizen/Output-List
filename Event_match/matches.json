@@ -30,36 +30,6 @@
         "isHot": true
     },
     {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-02 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3433/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3425/image",
-        "team1Title": "Toronto Raptors",
-        "team2Title": "Los Angeles Clippers",
-        "streamLink": "TSN4 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|drmScheme=clearkey&drmLicense=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7,)TSN5 SPORTS FHD,,https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|drmScheme=clearkey&drmLicense=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8,)SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63857/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.59/hls/NOOOA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-02 06:30:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3424/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3437/image",
-        "team1Title": "Detroit Pistons",
-        "team2Title": "Orlando Magic",
-        "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)NBA FHD 2,,https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https,)SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63856/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.50/hls/NOOO.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,)5Sport STARS,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
-        "isHot": true
-    },
-    {
-        "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-02 07:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
-        "team1Title": "Milwaukee Bucks",
-        "team2Title": "Philadelphia 76ers",
-        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63861/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/63860/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.41/hls/VIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
-        "isHot": true
-    },
-    {
         "eventTitle": "AMERICAN FOOTBALL | NCAA Division FBS",
         "matchTime": "2027-01-02 07:00:00",
         "team1Logo": "https://img.sofascore.com/api/v1/team/4327/image",
@@ -846,7 +816,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/4350/image",
         "team1Title": "North Dakota State Bison",
         "team2Title": "Ohio Bobcats",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -976,7 +946,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3435/image",
         "team1Title": "New Orleans Pelicans",
         "team2Title": "Miami Heat",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -986,7 +956,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3426/image",
         "team1Title": "Indiana Pacers",
         "team2Title": "Minnesota Timberwolves",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1026,7 +996,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3427/image",
         "team1Title": "Chicago Bulls",
         "team2Title": "Los Angeles Lakers",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1036,7 +1006,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3434/image",
         "team1Title": "Oklahoma City Thunder",
         "team2Title": "Utah Jazz",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1086,7 +1056,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3436/image",
         "team1Title": "Golden State Warriors",
         "team2Title": "Brooklyn Nets",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1106,7 +1076,7 @@
         "team2Logo": "https://img.sofascore.com/api/v1/team/3413/image",
         "team1Title": "Phoenix Suns",
         "team2Title": "Sacramento Kings",
-        "streamLink": "STREAM+ HD,,https://file.genoads.com/ch1.m3u8",
+        "streamLink": "",
         "isHot": false
     },
     {
@@ -1251,32 +1221,12 @@
     },
     {
         "eventTitle": "BASKETBALL | NBA",
-        "matchTime": "2027-01-02 04:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3431/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3429/image",
-        "team1Title": "Washington Wizards",
-        "team2Title": "San Antonio Spurs",
-        "streamLink": "NBA TV FHD,,https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd|drmScheme=clearkey&drmLicense=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef,)NBA FHD 2,,https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8|Referer=http://www.fawanews.sc/,)LOW QUALITY USE VPN,,http://193.47.62.41/hls/VIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd,)5Sport FHD,,https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "HOCKEY | NHL",
-        "matchTime": "2027-01-02 05:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/3697/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/3689/image",
-        "team1Title": "Pittsburgh Penguins",
-        "team2Title": "Minnesota Wild",
-        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63852/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
-        "isHot": false
-    },
-    {
-        "eventTitle": "BASKETBALL | NCAA Men's Division I",
-        "matchTime": "2027-01-02 06:00:00",
-        "team1Logo": "https://img.sofascore.com/api/v1/team/86830/image",
-        "team2Logo": "https://img.sofascore.com/api/v1/team/86680/image",
-        "team1Title": "Rider Broncs",
-        "team2Title": "Fairfield Stags",
-        "streamLink": "STREAM+ HD,,https://chatgpt.hereisman.net/playlist/63855/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+        "matchTime": "2027-01-02 07:00:00",
+        "team1Logo": "https://img.sofascore.com/api/v1/team/3410/image",
+        "team2Logo": "https://img.sofascore.com/api/v1/team/3420/image",
+        "team1Title": "Milwaukee Bucks",
+        "team2Title": "Philadelphia 76ers",
+        "streamLink": "SERVER+ HD,,https://chatgpt.hereisman.net/playlist/63861/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SERVER+ HD 2,,https://chatgpt.hereisman.net/playlist/63860/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net,)SPORTSCAST,,https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8,)LOW QUALITY USE VPN,,http://193.47.62.41/hls/VIIIAA.m3u8|Referer=https://nadia01eo.tn76degree12ec3out.cfd",
         "isHot": false
     }
 ]
